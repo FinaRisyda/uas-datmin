@@ -1,0 +1,4 @@
+Paket,Jumlah Transaksi,Jumlah Pengiklan,Confidence,Lift,Hasil Uji Tanpa IK0046
+Kawanua Pagi + Kawanua Sore,626,38,0.8768,1.4292,Tetap muncul
+K-TOON + Bapontar,39,11,0.975,10.8248,Tetap muncul
+K-POP + Bapontar,54,15,0.806,8.9482,Tetap muncul
